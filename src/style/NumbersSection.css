@@ -1,0 +1,14 @@
+.numbers {
+  display: flex;
+  justify-content: space-between;
+  background-color: #f0f0f0;
+  padding: 4rem;
+  font-size: 1rem;
+  color: white;
+  background: #151111;
+}
+
+.numbers .number {
+  font-size: 3rem;
+  font-weight: bold;
+}

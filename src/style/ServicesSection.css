@@ -1,0 +1,22 @@
+.services {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services .services-cards {
+  display: flex;
+  justify-content: center;
+}
+
+.services .card {
+  min-width: 300px;
+  padding: 1rem;
+}
+
+.services h2 {
+  position: relative;
+    margin: 4rem 0rem;
+  width: max-content;
+}

@@ -1,0 +1,62 @@
+.projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    margin-bottom: 10rem;
+}
+
+.projects h2 {
+    width: max-content;
+    margin: 4rem 0rem;
+    position: relative;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    width: 5rem;
+    height: 5rem;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    user-select: none; 
+    padding: 0.5rem 1rem;
+    border: 2px solid #333;
+    transition: background-color 0.3s ease;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    background-color: #aaa;
+    color: #fff;
+}
+
+.custom-navigation .swiper-button-prev:hover,
+.custom-navigation .swiper-button-next:hover {
+    background-color: #aaa;
+    color: #fff;
+}
+
+.custom-navigation .swiper-button-prev::after,
+.custom-navigation .swiper-button-next::after {
+    content: "" !important; /* Remove Swiper's default arrow content */
+}
+
+.custom-navigation {
+    width: 10rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem; 
+    margin-top: 2rem; 
+    position: absolute;
+    bottom: -5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}

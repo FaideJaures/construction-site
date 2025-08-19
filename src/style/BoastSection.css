@@ -1,0 +1,40 @@
+.boast {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+  background-color: #f8f8f8; 
+}
+
+.boast .card {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 30%;
+  border-right: 1px solid #ddd;
+  padding: 1rem;
+  text-align: center;
+}
+
+.boast .card:last-child {
+  border-right: none;
+}
+
+.boast .icon {
+  font-size: 3rem; /* Large icon size */
+  color: #213547; 
+  margin-bottom: 1rem;
+}
+
+.boast .title {
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.boast .caption {
+ max-width: 10rem;
+  font-weight: lighter;
+  color: #666; /* Lighter color for caption */
+  font-size: 0.9rem;
+}
